@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://vconomy.com/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://vconomy.com/cybercab/</loc><lastmod>2026-11-19</lastmod></url>
+  <url><loc>https://vconomy.com/news/</loc><lastmod>2026-11-19</lastmod></url>
+  <!-- SITEMAP-ADD:proton -->
+  <url><loc>https://vconomy.com/proton/</loc><lastmod>2026-11-25</lastmod></url>
+  <!-- /SITEMAP-ADD:proton -->
+  <url><loc>https://vconomy.com/about/</loc><lastmod>2026-11-19</lastmod></url>
+  <url><loc>https://vconomy.com/domains/</loc><lastmod>2026-11-19</lastmod></url>
+  <url><loc>https://vconomy.com/contact/</loc><lastmod>2026-11-19</lastmod></url>
+  <url><loc>https://vconomy.com/privacy/</loc><lastmod>2026-11-19</lastmod></url>
+</urlset>
